@@ -4,7 +4,7 @@ import "./globals.css";
 const outfit = localFont({ src: "../assets/fonts/outfit-latin.woff2", weight: "100 900", variable: "--font-outfit", display: "swap", fallback: ["Arial", "sans-serif"] });
 const ovo = localFont({ src: "../assets/fonts/ovo-latin.woff2", weight: "400", variable: "--font-ovo", display: "swap", fallback: ["Georgia", "serif"] });
 const title = "Mayank Somani | Senior Software Engineer | React & TypeScript";
-const description = "Senior Software Engineer with deep frontend expertise in React, TypeScript, and Next.js. Explore product ownership, architecture, performance, and reliable delivery.";
+const description = "Senior Software Engineer with deep frontend expertise in React, TypeScript, and Next.js. Leading frontend delivery of AI-powered Account Planning for Salesloft, and building Tripfolio end to end.";
 
 export const metadata = {
   title, description,

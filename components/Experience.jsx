@@ -3,7 +3,7 @@ import Section, { Tags } from "./Section";
 
 export default function Experience() {
   return (
-    <Section id="experience" eyebrow="Experience & ownership" title="Shipping software with product teams." description="Feature ownership, architecture, and technical delivery across enterprise collaboration, healthcare SaaS, and education products.">
+    <Section id="experience" eyebrow="Experience & ownership" title="Shipping software with product teams." description="Feature ownership, architecture, and technical delivery across AI-powered revenue tools, enterprise collaboration, healthcare SaaS, and education products.">
       <article className="rounded-2xl border border-gray-300 p-5 dark:border-white/25 sm:p-8">
         <div className="flex flex-col justify-between gap-3 border-b border-gray-200 pb-6 dark:border-white/15 sm:flex-row sm:items-start">
           <div><p className="eyebrow">Current role</p><h3 className="text-xl font-semibold sm:text-2xl">Bounteous x Accolite</h3><p className="mt-1 text-gray-600 dark:text-white/75">Senior Software Engineer · Remote</p></div>

@@ -5,7 +5,7 @@ import ActionIcon from "./ActionIcon";
 
 export default function Services() {
   return (
-    <Section id="expertise" eyebrow="How I build" title="Engineering expertise." description="Web architecture, data integration, performance, and the practices behind reliable product delivery.">
+    <Section id="expertise" eyebrow="How I build" title="Engineering expertise." description="Frontend-first engineer, comfortable across the stack when the product needs it.">
       <div className="grid gap-5 md:grid-cols-2">
         {expertise.map(item => <article key={item.title} className="surface-card">
           <h3 className="mb-3 text-lg font-semibold">{item.title}</h3><p className="mb-5 body-copy text-gray-600 dark:text-white/75">{item.description}</p><Tags items={item.tags} />

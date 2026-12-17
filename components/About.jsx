@@ -32,15 +32,15 @@ export default function About() {
             <p>
               I’m a <strong className="font-semibold text-gray-900 dark:text-white">Senior Software Engineer</strong> with
               deep frontend expertise, building products across enterprise collaboration,
-              healthcare SaaS, and education. My work spans shared deal plans,
-              permission-aware organization hierarchies, and multi-step prescription workflows.
+              healthcare SaaS, and education. My work spans AI-powered account planning,
+              shared deal plans, and multi-step prescription workflows.
             </p>
             <p>
               I take features from design through implementation, testing, and delivery.
               Alongside hands-on development, I define reusable components and state-management
               patterns, investigate workflow defects, optimize data fetching, and guide engineers
-              through design and code reviews. My experience also includes API integration and
-              Node.js application development for DevStalk.
+              through design and code reviews. Outside work, I am building Tripfolio end to end, from the
+              PostgreSQL schema and Express API to the React app and deployment.
             </p>
           </div>
         </div>
