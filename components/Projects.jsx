@@ -4,7 +4,7 @@ import Section, { Tags } from "./Section";
 
 export default function Projects() {
   return (
-    <Section id="projects" eyebrow="Independent product" title="Tripfolio, built end to end." description="A live full-stack product I am designing, building, testing and deploying on my own.">
+    <Section id="projects" eyebrow="Independent product" title="Tripfolio, built end to end." description="A live full-stack product I designed, built, tested and launched on my own.">
       {projects.map(project => <article key={project.name} className="rounded-2xl border border-gray-300 p-5 dark:border-white/25 sm:p-8">
         <div className="flex flex-col justify-between gap-4 border-b border-gray-200 pb-6 dark:border-white/15 md:flex-row md:items-start">
           <div className="max-w-2xl">
@@ -43,8 +43,10 @@ export default function Projects() {
             <ul className="mb-6 list-disc space-y-2 pl-5 body-copy text-gray-600 marker:text-pink-500 dark:text-white/75">
               {project.highlights.map(item => <li key={item}>{item}</li>)}
             </ul>
-            <h4 className="mb-2 font-semibold">Coming next</h4>
-            <p className="body-copy text-gray-600 dark:text-white/75">{project.comingNext}</p>
+            {project.comingNext && <>
+              <h4 className="mb-2 font-semibold">Coming next</h4>
+              <p className="body-copy text-gray-600 dark:text-white/75">{project.comingNext}</p>
+            </>}
           </div>
         </div>
         <Tags items={project.tags} />

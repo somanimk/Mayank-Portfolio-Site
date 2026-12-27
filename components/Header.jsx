@@ -32,7 +32,7 @@ export default function Header() {
         Software engineering.<br /><span className="text-pink-700 dark:text-pink-300">From interfaces to APIs.</span>
       </h1>
       <p className="max-w-2xl text-base leading-7 text-gray-600 dark:text-white/75 sm:text-lg sm:leading-8">
-        Frontend-first engineer with deep expertise in React, TypeScript, and Next.js. At Bounteous x Accolite, I lead frontend delivery of AI-powered Account Planning for Salesloft, and I am building Tripfolio, a full-stack group trip planner, on my own.
+        Frontend-first engineer with deep expertise in React, TypeScript, and Next.js. At Bounteous x Accolite, I lead frontend delivery of AI-powered Account Planning for Salesloft, and I built and launched Tripfolio, a full-stack group trip planner, on my own.
       </p>
       <div className="flex w-full flex-col justify-center gap-3 sm:w-auto sm:flex-row">
         <a href="#experience" className="button-primary">View experience <ActionIcon /></a>
