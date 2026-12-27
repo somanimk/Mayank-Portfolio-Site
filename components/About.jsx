@@ -39,7 +39,7 @@ export default function About() {
               I take features from design through implementation, testing, and delivery.
               Alongside hands-on development, I define reusable components and state-management
               patterns, investigate workflow defects, optimize data fetching, and guide engineers
-              through design and code reviews. Outside work, I am building Tripfolio end to end, from the
+              through design and code reviews. Outside work, I built and launched Tripfolio end to end, from the
               PostgreSQL schema and Express API to the React app and deployment.
             </p>
           </div>
